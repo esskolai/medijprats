@@ -1,2 +1,2 @@
-# medijprats
+# MēdijPrāts
 Mācību materiāli MēdijPrāts projektam
